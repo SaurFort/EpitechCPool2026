@@ -1,0 +1,9 @@
+\#*#
+*~
+main.c
+*.out
+*.o
+*.gnco
+*.gcda
+*.a
+compile.sh
