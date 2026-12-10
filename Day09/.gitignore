@@ -1,0 +1,14 @@
+\#*#
+*~
+main.c
+*.out
+*.o
+*.gnco
+*.gcda
+*.a
+compile.sh
+unit_tests
+*.gcno
+*.gcda
+concat_params
+tmp.h
