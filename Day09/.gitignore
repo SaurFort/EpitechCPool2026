@@ -1,6 +1,5 @@
 \#*#
 *~
-main.c
 *.out
 *.o
 *.gnco
@@ -10,5 +9,3 @@ compile.sh
 unit_tests
 *.gcno
 *.gcda
-concat_params
-tmp.h

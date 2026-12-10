@@ -10,7 +10,6 @@ unit_tests
 *.gcno
 *.gcda
 concat_params
-tmp.h
 cat
 !cat/
 grep

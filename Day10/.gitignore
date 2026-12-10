@@ -1,6 +1,5 @@
 \#*#
 *~
-main.c
 *.out
 *.o
 *.gnco
@@ -10,9 +9,6 @@ compile.sh
 unit_tests
 *.gcno
 *.gcda
-concat_params
-tmp.h
 do-op
 !.do-op.c
-my_opp.h
 my_advanced_do-op
