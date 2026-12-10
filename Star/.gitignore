@@ -1,0 +1,9 @@
+#*#
+*~
+my_putchar.c
+main.c
+*.txt
+build
+*.out
+star
+my_getnbr.c
