@@ -1,0 +1,10 @@
+\#*#
+*~
+*.gcda
+*.gcno
+*.out
+*.a
+main.c
+*.txt
+count_island
+compile.sh
