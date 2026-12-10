@@ -1,0 +1,4 @@
+root:x:0:0
+http 80/tcp
+https
+ftp 21/tcp
